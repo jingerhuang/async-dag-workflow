@@ -1,0 +1,8 @@
+# Async DAG Workflow 依赖项
+
+# 核心依赖 (Python 标准库已包含，无需额外安装)
+# asyncio, abc, typing, time
+
+# 用于工作流可视化功能
+matplotlib>=3.5.0
+networkx>=2.6.0

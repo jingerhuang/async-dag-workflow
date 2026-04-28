@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "async-dag-workflow"
+version = "0.1.0"
+authors = [
+    {name = "jingerhuang", email = "async_dag_workflow@163.com"},
+]
+description = "A lightweight, async-native DAG workflow engine for AI Agents and real-time applications."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.7"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+keywords = ["dag", "workflow", "asyncio", "async", "parallel"]
+
+[project.optional-dependencies]
+visualize = ["matplotlib>=3.5.0", "networkx>=2.6.0"]
+
+[project.urls]
+Homepage = "https://github.com/jingerhuang/async-dag-workflow"
+Documentation = "https://github.com/jingerhuang/async-dag-workflow#readme"
+Repository = "https://github.com/jingerhuang/async-dag-workflow"
+"Bug Tracker" = "https://github.com/jingerhuang/async-dag-workflow/issues"
